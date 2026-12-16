@@ -120,3 +120,4 @@ Aplikasi web asisten cerdas berbasis **Next.js App Router + TypeScript + Tailwin
 4. Pastikan `src/generated/kb-index.json` sudah di-commit ke Git (dibangun secara lokal sebelum push agar tidak perlu membangun embedding ulang di Vercel build).
 5. `next.config.ts` sudah dikonfigurasi dengan `outputFileTracingExcludes` untuk mengecualikan file mentah `knowledge-base/internal/**/*` dari bundle publik serverless.
 6. Klik **Deploy**. Setiap kali ada pembaruan dokumen, jalankan `npm run kb:build` secara lokal, commit ke Git, dan Vercel akan otomatis melakukan deployment ulang.
+# chatbot-simbg
