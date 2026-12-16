@@ -122,3 +122,4 @@ Aplikasi web asisten cerdas berbasis **Next.js App Router + TypeScript + Tailwin
 6. Klik **Deploy**. Setiap kali ada pembaruan dokumen, jalankan `npm run kb:build` secara lokal, commit ke Git, dan Vercel akan otomatis melakukan deployment ulang.
 # chatbot-simbg
 # chatbotsimbg2
+# chatbotsimbg2
